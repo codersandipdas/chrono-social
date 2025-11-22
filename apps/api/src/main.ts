@@ -3,6 +3,8 @@ import { AppModule } from './app.module';
 
 async function bootstrap() {
   const app = await NestFactory.create(AppModule);
-  await app.listen(process.env.PORT ?? 8080);
+  const PORT = process.env.PORT || 3000;
+  await app.listen(PORT ?? 8080);
+  console.log(`API running on ${PORT}`);
 }
 bootstrap();
