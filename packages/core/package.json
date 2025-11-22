@@ -6,7 +6,10 @@
     "build": "tsc"
   },
   "exports": {
-    "./*": "./src/*.ts"
+    "./env": {
+      "types": "./src/index.ts",
+      "default": "./dist/index.js"
+    }
   },
   "devDependencies": {
     "@repo/typescript-config": "workspace:*",

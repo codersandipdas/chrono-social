@@ -3,7 +3,7 @@ import { ConfigModule } from '@nestjs/config';
 
 import { AppController } from './app.controller';
 import { AppService } from './app.service';
-import { validateBackendEnv } from '@chrono/core';
+import { validateBackendEnv } from '@chrono/core/env';
 
 @Module({
   imports: [
